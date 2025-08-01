@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CampusCart – Smart Deals for Students</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navigation Header -->
+    <header class="header">
+        <nav class="nav">
+            <div class="nav-brand">
+                <h1>CampusCart</h1>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#home" class="nav-link">Home</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+                <li><a href="#" class="nav-link cart-toggle" id="cartToggle">Cart (<span id="cartCount">0</span>)</a></li>
+                <li><a href="#" class="nav-link wishlist-toggle" id="wishlistToggle">Wishlist (<span id="wishlistCount">0</span>)</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Main Content -->
+    <main>
+        <!-- Hero Section -->
+        <section id="home" class="hero">
+            <div class="container">
+                <h2 class="hero-title">CampusCart – Smart Deals for Students</h2>
+                <p class="hero-subtitle">Find the best deals on student essentials</p>
+            </div>
+        </section>
+
+        <!-- Products Section -->
+        <section class="products-section">
+            <div class="container">
+                <h3 class="section-title">Featured Products</h3>
+                <div class="products-grid" id="productsGrid">
+                    <!-- Products will be loaded by JavaScript -->
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact-section">
+        <div class="container">
+            <h3 class="section-title">Contact Us</h3>
+            <div class="contact-info">
+                <div class="contact-item">
+                    <h4>Email</h4>
+                    <p>info@campuscart.lk</p>
+                </div>
+                <div class="contact-item">
+                    <h4>WhatsApp</h4>
+                    <p>+94 77 123 4567</p>
+                    <a href="https://wa.me/94771234567?text=Hi! I'm interested in your products" class="whatsapp-btn" target="_blank">
+                        Chat with us
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p class="privacy-note">
+                We don't collect personal data. Buyer and seller are responsible for transactions.
+            </p>
+            <p class="copyright">
+                © 2025 CampusCart. All rights reserved.
+            </p>
+        </div>
+    </footer>
+
+    <!-- Cart Sidebar -->
+    <div class="cart-sidebar" id="cartSidebar">
+        <div class="cart-header">
+            <h3>Shopping Cart</h3>
+            <button class="close-btn" id="closeCart">&times;</button>
+        </div>
+        <div class="cart-content" id="cartContent">
+            <div class="empty-cart">
+                <p>Your cart is empty</p>
+            </div>
+        </div>
+        <div class="cart-footer">
+            <div class="cart-total" id="cartTotal">Total: LKR 0</div>
+            <button class="checkout-btn" id="checkoutBtn">Checkout via WhatsApp</button>
+            <button class="clear-cart-btn" id="clearCartBtn">Clear Cart</button>
+        </div>
+    </div>
+
+    <!-- Wishlist Sidebar -->
+    <div class="wishlist-sidebar" id="wishlistSidebar">
+        <div class="wishlist-header">
+            <h3>Wishlist</h3>
+            <button class="close-btn" id="closeWishlist">&times;</button>
+        </div>
+        <div class="wishlist-content" id="wishlistContent">
+            <div class="empty-wishlist">
+                <p>Your wishlist is empty</p>
+            </div>
+        </div>
+        <div class="wishlist-footer">
+            <button class="clear-wishlist-btn" id="clearWishlistBtn">Clear Wishlist</button>
+        </div>
+    </div>
+
+    <!-- Overlay -->
+    <div class="overlay" id="overlay"></div>
+
+    <script src="script.js"></script>
+</body>
+</html>

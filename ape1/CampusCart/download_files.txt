@@ -1,0 +1,24 @@
+CampusCart Website Files - Ready for Download
+
+This folder contains 3 files:
+1. index.html - The main HTML structure
+2. styles.css - All CSS styling and animations  
+3. script.js - JavaScript functionality for cart/wishlist
+
+Instructions:
+1. Create a new folder for your website
+2. Copy each file content and save with the exact filename
+3. Make sure all 3 files are in the same folder
+4. Open index.html in your web browser
+5. For development, you can use any local server like Live Server extension in VS Code
+
+Features included:
+- Responsive design
+- Shopping cart functionality
+- Wishlist system
+- WhatsApp integration
+- Beautiful animations and gradients
+- Local storage for persistent data
+- Mobile-friendly interface
+
+Contact: Update the WhatsApp number in script.js (line 70) to your own number.
